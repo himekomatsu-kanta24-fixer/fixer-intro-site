@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>株式会社FIXER 会社紹介 | Technology to FIX your challenges.</title>
+<meta name="description" content="株式会社FIXERの会社紹介。2009年創業のクラウドネイティブ／生成AIカンパニー。cloud.config・GaiXerを中核に、クラウドからオンプレミスまで生成AIの実務活用を支援します。">
+<meta property="og:title" content="株式会社FIXER 会社紹介">
+<meta property="og:description" content="Technology to FIX your challenges. クラウドと生成AIで新時代を切り開く企業、FIXERの紹介サイト。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --red:#E60027;
+  --red-dark:#b3001f;
+  --ink:#0a0a0d;
+  --ink-2:#141419;
+  --ink-3:#1d1d24;
+  --line:rgba(255,255,255,.10);
+  --line-strong:rgba(255,255,255,.20);
+  --txt:#f2f2f4;
+  --txt-mut:#a0a0aa;
+  --txt-dim:#6c6c78;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Helvetica Neue","Segoe UI","Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic",Meiryo,sans-serif;
+  background:var(--ink);color:var(--txt);line-height:1.7;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden;
+}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.en{font-family:"Helvetica Neue",Arial,sans-serif;letter-spacing:.04em}
+.mono{font-variant-numeric:tabular-nums}
+
+/* header */
+header{
+  position:fixed;top:0;left:0;right:0;z-index:50;
+  background:rgba(10,10,13,.72);backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);transition:background .3s;
+}
+.nav{display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.14em;font-size:20px}
+.logo .dot{width:11px;height:11px;background:var(--red);border-radius:2px;transform:rotate(45deg)}
+.nav-links{display:flex;gap:30px;font-size:13.5px;color:var(--txt-mut);letter-spacing:.06em}
+.nav-links a{transition:color .2s;position:relative}
+.nav-links a:hover{color:#fff}
+.nav-cta{border:1px solid var(--red);color:#fff;padding:9px 20px;border-radius:2px;font-size:13px;letter-spacing:.06em;transition:.25s;background:var(--red)}
+.nav-cta:hover{background:transparent;color:var(--red)}
+@media(max-width:820px){.nav-links{display:none}}
+
+/* hero */
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;overflow:hidden;
+  background:radial-gradient(1200px 700px at 78% 18%,rgba(230,0,39,.20),transparent 60%),
+             radial-gradient(900px 600px at 12% 92%,rgba(230,0,39,.10),transparent 55%),var(--ink);}
+.grid-bg{position:absolute;inset:0;
+  background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
+  background-size:64px 64px;mask-image:radial-gradient(ellipse 90% 80% at 50% 40%,#000 30%,transparent 78%);opacity:.55}
+.hero-inner{position:relative;z-index:2;padding:120px 0 80px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12.5px;letter-spacing:.22em;color:var(--red);
+  border:1px solid var(--line-strong);border-radius:2px;padding:7px 15px;margin-bottom:30px;text-transform:uppercase}
+.eyebrow::before{content:"";width:6px;height:6px;background:var(--red);border-radius:50%;box-shadow:0 0 12px var(--red)}
+.hero h1{font-size:clamp(38px,7vw,84px);line-height:1.04;font-weight:800;letter-spacing:-.01em;margin-bottom:8px}
+.hero h1 .fix{color:var(--red);position:relative}
+.hero .sub-jp{font-size:clamp(17px,2.4vw,25px);font-weight:700;letter-spacing:.02em;margin:26px 0 20px;color:#fff}
+.hero p.lead{max-width:640px;color:var(--txt-mut);font-size:15.5px}
+.hero-cta{display:flex;gap:16px;margin-top:42px;flex-wrap:wrap}
+.btn{padding:15px 30px;border-radius:2px;font-size:14px;letter-spacing:.05em;font-weight:700;transition:.25s;display:inline-flex;align-items:center;gap:10px}
+.btn-primary{background:var(--red);color:#fff}
+.btn-primary:hover{background:var(--red-dark);transform:translateY(-2px)}
+.btn-ghost{border:1px solid var(--line-strong);color:#fff}
+.btn-ghost:hover{border-color:var(--red);color:var(--red)}
+.hero-stats{display:flex;gap:40px;margin-top:64px;flex-wrap:wrap}
+.hero-stats .st .n{font-size:34px;font-weight:800;color:#fff;letter-spacing:.01em}
+.hero-stats .st .n span{color:var(--red);font-size:20px}
+.hero-stats .st .l{font-size:12px;color:var(--txt-dim);letter-spacing:.1em;text-transform:uppercase;margin-top:2px}
+
+/* section shell */
+section.blk{padding:110px 0;position:relative}
+.sec-head{margin-bottom:56px}
+.sec-tag{color:var(--red);font-size:13px;letter-spacing:.28em;font-weight:700;text-transform:uppercase;display:block;margin-bottom:14px}
+.sec-title{font-size:clamp(27px,4vw,42px);font-weight:800;line-height:1.2;letter-spacing:.01em}
+.sec-lead{color:var(--txt-mut);max-width:720px;margin-top:18px;font-size:15.5px}
+.alt{background:var(--ink-2)}
+
+/* vision */
+.vision-quote{font-size:clamp(26px,4.5vw,50px);font-weight:800;line-height:1.28;letter-spacing:.01em}
+.vision-quote .accent{color:var(--red)}
+.vision-body{color:var(--txt-mut);margin-top:28px;max-width:760px;font-size:15.5px}
+.vgrid{display:grid;grid-template-columns:1.1fr 1fr;gap:50px;align-items:center;margin-top:20px}
+.ceo-card{border:1px solid var(--line);border-radius:4px;background:var(--ink-3);padding:34px}
+.ceo-card .role{color:var(--red);font-size:12px;letter-spacing:.2em;text-transform:uppercase}
+.ceo-card .name{font-size:26px;font-weight:800;margin:6px 0 18px}
+.ceo-card p{color:var(--txt-mut);font-size:14.5px}
+@media(max-width:820px){.vgrid{grid-template-columns:1fr;gap:30px}}
+
+/* info table */
+.info-table{width:100%;border-collapse:collapse;margin-top:10px;border-top:1px solid var(--line)}
+.info-table th,.info-table td{text-align:left;padding:18px 4px;border-bottom:1px solid var(--line);vertical-align:top;font-size:14.5px}
+.info-table th{width:210px;color:var(--txt-dim);font-weight:600;letter-spacing:.08em}
+.info-table td{color:var(--txt)}
+.info-table td small{color:var(--txt-dim)}
+@media(max-width:600px){.info-table th{width:130px;font-size:13px}}
+
+/* services */
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+@media(max-width:900px){.svc-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.svc-grid{grid-template-columns:1fr}}
+.svc{border:1px solid var(--line);border-radius:4px;padding:30px 26px;background:var(--ink);transition:.28s;position:relative;overflow:hidden}
+.svc::before{content:"";position:absolute;left:0;top:0;width:100%;height:3px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .3s}
+.svc:hover{border-color:var(--line-strong);transform:translateY(-4px);background:var(--ink-3)}
+.svc:hover::before{transform:scaleX(1)}
+.svc .ic{width:46px;height:46px;border:1px solid var(--red);border-radius:3px;display:flex;align-items:center;justify-content:center;color:var(--red);font-size:22px;margin-bottom:20px}
+.svc h3{font-size:18px;font-weight:800;margin-bottom:6px}
+.svc .tag{font-size:11.5px;color:var(--red);letter-spacing:.14em;text-transform:uppercase;margin-bottom:12px}
+.svc p{color:var(--txt-mut);font-size:14px}
+.model-row{display:flex;gap:16px;flex-wrap:wrap;margin-top:46px}
+.model{flex:1;min-width:200px;border:1px solid var(--line);border-left:3px solid var(--red);padding:22px 24px;background:var(--ink-3)}
+.model .k{font-size:12px;color:var(--red);letter-spacing:.16em;text-transform:uppercase}
+.model .v{font-size:18px;font-weight:800;margin-top:8px}
+.model p{color:var(--txt-mut);font-size:13.5px;margin-top:8px}
+.partners{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:44px;color:var(--txt-dim);font-size:13px}
+.partners .pchip{border:1px solid var(--line);border-radius:2px;padding:10px 18px;color:var(--txt);font-weight:700;letter-spacing:.05em}
+.partners .pchip b{color:var(--red)}
+
+/* timeline */
+.tl{position:relative;margin-top:20px;padding-left:8px}
+.tl::before{content:"";position:absolute;left:0;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--red),rgba(230,0,39,.15))}
+.tl-item{position:relative;padding:0 0 34px 40px}
+.tl-item::before{content:"";position:absolute;left:-6px;top:5px;width:14px;height:14px;background:var(--ink);border:3px solid var(--red);border-radius:50%}
+.tl-item .yr{font-size:22px;font-weight:800;color:#fff;letter-spacing:.02em}
+.tl-item .ev{color:var(--txt-mut);font-size:14.5px;margin-top:4px}
+.tl-item .ev b{color:var(--txt)}
+.awards-note{color:var(--txt-dim);font-size:13px;margin-top:8px}
+.hl{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:56px}
+@media(max-width:820px){.hl{grid-template-columns:repeat(2,1fr)}}
+.hl .c{border:1px solid var(--line);border-radius:4px;padding:24px 20px;background:var(--ink-3)}
+.hl .c .n{font-size:30px;font-weight:800;color:var(--red)}
+.hl .c .n span{font-size:15px;color:var(--txt)}
+.hl .c .t{font-size:12.5px;color:var(--txt-mut);letter-spacing:.06em;margin-top:6px}
+
+/* cta */
+.cta-blk{background:linear-gradient(120deg,var(--red-dark),var(--red));text-align:center;padding:88px 24px}
+.cta-blk h2{font-size:clamp(26px,4vw,42px);font-weight:800;color:#fff}
+.cta-blk p{color:rgba(255,255,255,.85);margin:16px auto 34px;max-width:560px}
+.cta-blk .btn-white{background:#fff;color:var(--red);font-weight:800}
+.cta-blk .btn-white:hover{transform:translateY(-2px);background:#0a0a0d;color:#fff}
+
+/* footer */
+footer{background:var(--ink);border-top:1px solid var(--line);padding:60px 0 34px}
+.foot-top{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;margin-bottom:40px}
+.foot-links{display:flex;gap:40px;flex-wrap:wrap;font-size:13.5px;color:var(--txt-mut)}
+.foot-links a:hover{color:var(--red)}
+.foot-note{color:var(--txt-dim);font-size:12.5px;border-top:1px solid var(--line);padding-top:24px;line-height:1.9}
+.foot-note a{color:var(--txt-mut);text-decoration:underline}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<header id="hd">
+  <div class="wrap nav">
+    <a href="#top" class="logo en"><span class="dot"></span>FIXER</a>
+    <nav class="nav-links en">
+      <a href="#vision">Vision</a>
+      <a href="#company">Company</a>
+      <a href="#service">Service</a>
+      <a href="#history">History</a>
+    </nav>
+    <a href="https://fixer.co.jp/contact/" target="_blank" rel="noopener" class="nav-cta en">Contact</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="grid-bg"></div>
+  <div class="wrap hero-inner">
+    <span class="eyebrow en">Cloud Native × Generative AI</span>
+    <h1 class="en">Technology to<br><span class="fix">FIX</span> your challenges.</h1>
+    <div class="sub-jp">あなたのチャレンジを、テクノロジーで成就する。</div>
+    <p class="lead">株式会社FIXERは、クラウドからオンプレミスまでを含む柔軟な構成により、さまざまな現場で生成AIを実務に活用できる環境を提供するクラウドネイティブカンパニーです。テクノロジーで業務の負荷を軽減し、人が本来注力すべき価値創出に集中できる社会の実現を目指しています。</p>
+    <div class="hero-cta">
+      <a href="#service" class="btn btn-primary en">View Services →</a>
+      <a href="#company" class="btn btn-ghost en">Company Info</a>
+    </div>
+    <div class="hero-stats">
+      <div class="st"><div class="n mono">2009<span>〜</span></div><div class="l en">Founded</div></div>
+      <div class="st"><div class="n mono">328<span>名</span></div><div class="l en">Employees</div></div>
+      <div class="st"><div class="n mono">28.0<span>歳</span></div><div class="l en">Avg. age</div></div>
+      <div class="st"><div class="n mono">4<span>拠点</span></div><div class="l en">Offices</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- VISION -->
+<section class="blk" id="vision">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-tag en">Our Vision</span>
+      <div class="vision-quote">高度情報化社会の<br>プラットフォームを、<span class="accent">革新</span>していく。</div>
+      <p class="vision-body">スローガンに込めた「FIX（＝成就）」とは、お客さまのチャレンジを実現し、事業の価値を高めること。そして「your challenges」は、お客さまとFIXERの社員、あらゆるステークホルダーのチャレンジを示します。その全てをテクノロジーでFIXすることが、私たちの歓びであり、みなさまへの約束です。</p>
+    </div>
+    <div class="vgrid">
+      <div class="reveal">
+        <p class="vision-body" style="margin-top:0">FIXERはテクノロジーの力を信じています。情報が増え、価値が多様化する高度情報化社会。そこに生きる人々の挑戦をカタチにするために、クラウドソリューションベンダーとして挑戦し続け、次の社会のシアワセのための提案をしていきます。</p>
+      </div>
+      <div class="ceo-card reveal">
+        <div class="role en">CEO Message</div>
+        <div class="name">松岡 清一</div>
+        <p>代表取締役社長。「クラウドとAIで新時代を切り開く」を掲げ、狩猟採集・農耕・産業社会と続いてきた人類の歩みの先、"高度情報化社会のプラットフォーム"を革新することを一生の仕事と定める。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPANY -->
+<section class="blk alt" id="company">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-tag en">Company Information</span>
+      <div class="sec-title">会社概要</div>
+      <p class="sec-lead">2009年創業。東京本社に加え、名古屋・四日市・津の3事業所を展開する、クラウドと生成AIの専業カンパニーです。</p>
+    </div>
+    <div class="reveal">
+    <table class="info-table">
+      <tr><th>会社名</th><td>株式会社FIXER（FIXER Inc.）</td></tr>
+      <tr><th>創業</th><td>2009年11月6日</td></tr>
+      <tr><th>資本金</th><td>1,214百万円</td></tr>
+      <tr><th>従業員数</th><td>328名 <small>※2026年4月1日現在</small></td></tr>
+      <tr><th>平均年齢</th><td>28.0歳</td></tr>
+      <tr><th>代表者</th><td>代表取締役社長　松岡 清一</td></tr>
+      <tr><th>役員</th><td>取締役　磐前 豪／取締役（監査等委員・社外）　山本 敬二郎・梅本 麻衣・山口 貢</td></tr>
+      <tr><th>グループ会社</th><td>株式会社メディカルAIソリューションズ</td></tr>
+      <tr><th>事業所</th><td>東京本社（港区芝浦 シーバンスS館 最上階）<br>名古屋事業所（大名古屋ビルヂング）／四日市事業所（ユマニテクプラザ）／津事業所（津三交ビルディング）</td></tr>
+    </table>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICE -->
+<section class="blk" id="service">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-tag en">Service</span>
+      <div class="sec-title">事業・サービス</div>
+      <p class="sec-lead">開発の100%をクラウド上で行うノウハウを独自サービス化。クラウドの導入・運用から、機密データも安全に扱える生成AIまで、一気通貫で提供します。</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc reveal"><div class="ic">☁</div><div class="tag en">Managed Service</div><h3>cloud.config</h3><p>Microsoft Azureの導入設計・運用を、24時間365日の監視とともに提供するFIXERオリジナルのフルマネージドサービス。クラウドの保守・運用を一気通貫で担います。</p></div>
+      <div class="svc reveal"><div class="ic">◆</div><div class="tag en">Generative AI</div><h3>GaiXer</h3><p>自社の機密データも安全に利用できる生成AIプラットフォーム。業務の現場で"使える"生成AI活用環境を実現します。</p></div>
+      <div class="svc reveal"><div class="ic">▣</div><div class="tag en">On-Premise AI</div><h3>Sovereign GaiXer</h3><p>組織の閉域ネットワーク内で完結する、オンプレミス型の生成AI。高いセキュリティ要件が求められる領域に対応します。</p></div>
+      <div class="svc reveal"><div class="ic">⚙</div><div class="tag en">System Development</div><h3>システム開発・クラウド移行</h3><p>お客様のクラウド活用を、FIXERのスペシャリストが設計から運用まで一気通貫でサポート。新規開発・移行いずれにも対応します。</p></div>
+      <div class="svc reveal"><div class="ic">✚</div><div class="tag en">Medical AI</div><h3>GaiXer Medical Agent／AI医事課長</h3><p>生成AIで看護サマリー作成やレセプト管理・集計を効率化。医療の質向上と医師・看護師の働き方改革を支援します。</p></div>
+      <div class="svc reveal"><div class="ic">◇</div><div class="tag en">Education</div><h3>GaiXer Academy</h3><p>生成AIをビジネス基礎力から応用力まで体系的に学び、AI時代の即戦力となるコア人材を育成する講座。</p></div>
+    </div>
+
+    <div class="model-row reveal">
+      <div class="model"><div class="k en">01 / Project</div><div class="v">プロジェクト型サービス</div><p>ハイブリッド型の開発手法で、高品質・短納期・高柔軟性を両立。</p></div>
+      <div class="model"><div class="k en">02 / Managed</div><div class="v">リセール・マネージドサービス</div><p>パブリッククラウド／クラウドサービスの提供と運用を代行。</p></div>
+      <div class="model"><div class="k en">03 / SaaS</div><div class="v">SaaS</div><p>GaiXerシリーズをはじめ、自社プロダクトを継続的に提供。</p></div>
+    </div>
+
+    <div class="partners reveal">
+      <span class="en" style="letter-spacing:.16em;text-transform:uppercase">Technology Partners</span>
+      <span class="pchip">Microsoft <b>Azure</b></span>
+      <span class="pchip">Amazon <b>Web Services</b></span>
+      <span class="pchip"><b>Azure Expert MSP</b> 認定</span>
+    </div>
+  </div>
+</section>
+
+<!-- HISTORY -->
+<section class="blk alt" id="history">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-tag en">History &amp; Achievements</span>
+      <div class="sec-title">沿革・実績</div>
+      <p class="sec-lead">Microsoft Japan Partner of the Yearを10年以上にわたり連続受賞。世界水準の技術力が評価され続けています。</p>
+    </div>
+
+    <div class="hl reveal">
+      <div class="c"><div class="n mono">2009</div><div class="t">クラウドネイティブカンパニーとして創業</div></div>
+      <div class="c"><div class="n mono">2019</div><div class="t">Azure最高位認定「Azure Expert MSP」取得</div></div>
+      <div class="c"><div class="n mono">10<span>年連続+</span></div><div class="t">Microsoft Japan Partner of the Year 受賞</div></div>
+      <div class="c"><div class="n mono">2025</div><div class="t">Inclusion Changemaker アワード受賞</div></div>
+    </div>
+
+    <div class="tl reveal">
+      <div class="tl-item"><div class="yr mono">2025</div><div class="ev">Microsoft Japan Partner of the Year <b>「Inclusion Changemaker アワード」</b></div></div>
+      <div class="tl-item"><div class="yr mono">2024</div><div class="ev">Microsoft Japan Partner of the Year <b>「Government アワード」「Healthcare and Life Sciences アワード」</b></div></div>
+      <div class="tl-item"><div class="yr mono">2022</div><div class="ev">Microsoft Japan Partner of the Year <b>「Modernizing Applications アワード」</b></div></div>
+      <div class="tl-item"><div class="yr mono">2021</div><div class="ev">Microsoft Partner of the Year <b>「Cloud Native App Development アワード」</b>（米国本国より受賞）</div></div>
+      <div class="tl-item"><div class="yr mono">2020</div><div class="ev">Microsoft Japan Partner of the Year <b>「Social Responsibility アワード」</b></div></div>
+      <div class="tl-item"><div class="yr mono">2019</div><div class="ev">Azure最高位パートナー認定 <b>「Azure Expert MSP」</b>取得／Financial Services アワード受賞</div></div>
+      <div class="tl-item"><div class="yr mono">2017</div><div class="ev">Microsoft <b>Country Partner of the Year</b>（Microsoft Worldwide Partner Award）</div></div>
+      <div class="tl-item"><div class="yr mono">2015</div><div class="ev">Microsoft <b>First CSP – Qualified Vendor in Japan</b></div></div>
+      <div class="tl-item"><div class="yr mono">2013</div><div class="ev">Microsoft Japan Partner of the Year <b>Windows Azure パートナーアワード（Cloud Service Vendor）</b></div></div>
+    </div>
+    <p class="awards-note">※ 主要な受賞歴を抜粋。2013年以降、Microsoft Japan Partner of the Yearを継続的に受賞しています。</p>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-blk">
+  <h2>世界一を、生成せよ。</h2>
+  <p>クラウドと生成AIで新時代を切り開くFIXER。詳しい情報やお問い合わせは公式サイトから。</p>
+  <a href="https://fixer.co.jp/" target="_blank" rel="noopener" class="btn btn-white en">公式サイトへ →</a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <a href="#top" class="logo en" style="font-size:22px"><span class="dot"></span>FIXER</a>
+      <nav class="foot-links en">
+        <a href="https://fixer.co.jp/about/" target="_blank" rel="noopener">About</a>
+        <a href="https://fixer.co.jp/service/" target="_blank" rel="noopener">Service</a>
+        <a href="https://fixer.co.jp/recruit/" target="_blank" rel="noopener">Recruit</a>
+        <a href="https://fixer.co.jp/news/" target="_blank" rel="noopener">News</a>
+        <a href="https://fixer.co.jp/ir/" target="_blank" rel="noopener">IR</a>
+        <a href="https://fixer.co.jp/contact/" target="_blank" rel="noopener">Contact</a>
+      </nav>
+    </div>
+    <div class="foot-note">
+      本サイトは株式会社FIXERの公開情報（<a href="https://fixer.co.jp/" target="_blank" rel="noopener">fixer.co.jp</a>）をもとに作成した紹介用ページです。最新かつ正確な情報は公式サイトをご確認ください。<br>
+      情報出典：株式会社FIXER 公式サイト（会社概要は2026年4月1日現在）。&nbsp;© 2026 FIXER Inc. 各社名・サービス名・ロゴは各社の商標または登録商標です。
+    </div>
+  </div>
+</footer>
+
+<script>
+const hd=document.getElementById('hd');
+addEventListener('scroll',()=>{hd.style.background=scrollY>40?'rgba(10,10,13,.92)':'rgba(10,10,13,.72)'});
+const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(i%3*70)+'ms';io.observe(el)});
+</script>
+</body>
+</html>
